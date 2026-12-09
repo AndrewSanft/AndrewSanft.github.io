@@ -2,57 +2,102 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="Style.css">
-  <title>Andrew Sanft</title>
+  <title>Andrew Sanft | Computer Science Portfolio</title>
 </head>
-<body style="font-family: Arial, sans-serif; margin: 30px;">
+<body>
 
-  <!-- Header Container (Pushes buttons to top right) -->
-  <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-    
-    <!-- Left Side: Name, Major, GPA -->
-    <div>
-      <h1 style="margin: 0; font-size: 2rem;">Andrew Sanft</h1>
-      <h2 style="margin: 6px 0 0 0; font-size: 1.2rem; color: silver; font-weight: normal;">
-        Senior Comp Sci Major, Minor in Management
-      </h2>
-      <p style="margin-top: 10px;"><strong>GPA</strong> - 3.6</p>
-      <p style="margin:0; white-space: nowrap;"><strong>Phone Number</strong> 508-287-8449</p>
+  <!-- Top Navigation -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Andrew Sanft</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="project.html">Projects</a>
+        <a href="Andrew Sanft Resume.docx-2.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+      </div>
     </div>
+  </nav>
 
-    
-    <div style="display: flex; gap: 8px;">
-      <a href="https://github.com/AndrewSanft" target="_blank" style="background-color: #24292e; color: white; padding: 8px 14px; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 14px;">GitHub</a>
-      <a href="https://www.linkedin.com/in/andrew-sanft-268570274/" target="_blank" style="background-color: #0a66c2; color: white; padding: 8px 14px; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 14px;">LinkedIn</a>
-      <a href="mailto:sanft2023@gmail.com" style="background-color: #2b8a3e; color: white; padding: 8px 14px; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 14px;">Email</a>
-    </div>
+  <main class="container-main">
+    <!-- Hero Section -->
+    <section class="hero-card">
+      <div>
+        <h1 class="hero-title">Andrew Sanft</h1>
+        <p class="hero-subtitle">Senior Computer Science Major &bull; Minor in Management</p>
+        <div class="hero-meta">
+          <span><strong>University:</strong> Bridgewater State University</span>
+          <span><strong>GPA:</strong> 3.6</span>
+          <span><strong>Phone:</strong> 508-287-8449</span>
+        </div>
 
-  </div>
+        <div class="cta-row">
+          <a href="project.html" class="btn-primary-custom">Explore My Projects &rarr;</a>
+          <a href="Andrew Sanft Resume.docx-2.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary-custom">
+            Download Resume (PDF)
+          </a>
+        </div>
+      </div>
 
-  <hr style="margin: 20px 0; border: none; border-top: 1px solid #ccc;">
+      <div class="social-buttons">
+        <a href="https://github.com/AndrewSanft" target="_blank" rel="noopener noreferrer" class="btn-social btn-github">GitHub</a>
+        <a href="https://www.linkedin.com/in/andrew-sanft-268570274/" target="_blank" rel="noopener noreferrer" class="btn-social btn-linkedin">LinkedIn</a>
+        <a href="mailto:sanft2023@gmail.com" class="btn-social btn-email">Email</a>
+      </div>
+    </section>
 
-  <p><strong>Current Classes this semester</strong></p>
-  <p style="line-height: 1.6;">
-    <strong>335 Web development</strong><br>
-    <strong>390 Software Engineering</strong><br>
-    <strong>Econ 101 Principles of Microeconomics</strong><br>
-    <strong>200 Marketing Principles</strong>
-  </p>
+    <!-- Two-Column Coursework & Skills -->
+    <section class="section-grid">
+      <div class="info-card">
+        <h2>Fall 2026 Coursework</h2>
+        <ul class="course-list">
+          <li><span>Web Development</span> <span class="course-code">COMP 335</span></li>
+          <li><span>Software Engineering</span> <span class="course-code">COMP 390</span></li>
+          <li><span>Principles of Microeconomics</span> <span class="course-code">ECON 101</span></li>
+          <li><span>Marketing Principles</span> <span class="course-code">MGMT 200</span></li>
+        </ul>
+      </div>
 
-  <hr style="margin: 20px 0; border: none; border-top: 1px solid #ccc;">
+      <div class="info-card">
+        <h2>Technical Stack &amp; Tools</h2>
+        <p style="color: var(--text-muted); font-size: 0.93rem;">
+          Focused on full-stack web applications, data analytics, and object-oriented software development.
+        </p>
+        <div class="tag-group">
+          <span class="tag">Python</span>
+          <span class="tag">Java / JavaFX</span>
+          <span class="tag">JavaScript / React</span>
+          <span class="tag">Node.js &amp; Express</span>
+          <span class="tag">HTML5 &amp; CSS3</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Flask</span>
+          <span class="tag">Pandas &amp; Scikit-Learn</span>
+          <span class="tag">Git &amp; GitHub</span>
+          <span class="tag">Linux / Bash</span>
+        </div>
+      </div>
+    </section>
 
-  
-  <div class="resume-link">
-    <a href="Andrew Sanft Resume.docx-2.pdf" target="_blank" rel="noopener noreferrer" style="color: #0066cc; font-weight: bold; font-size: 16px;">
-      View / Download My Resume (PDF)
-    </a>
-  </div>
-  <div class="project.html">
-    <a href="project.html" target="_blank" rel="noopener noreferrer" style="color: #0066cc; font-weight: bold; font-size: 16px;">
-      Link to my Projects
-    </a>
-  </div>
+    <!-- Embedded Resume Preview -->
+    <section class="resume-section">
+      <div class="resume-header">
+        <h2>Resume Preview</h2>
+        <a href="Andrew Sanft Resume.docx-2.pdf" target="_blank" rel="noopener noreferrer" class="project-link">
+          Open Fullscreen PDF &rarr;
+        </a>
+      </div>
+      <iframe
+        src="Andrew Sanft Resume.docx-2.pdf"
+        class="resume-frame"
+        title="Andrew Sanft Resume">
+      </iframe>
+    </section>
+  </main>
 
+  <footer>
+    &copy; 2026 Andrew Sanft &bull; Bridgewater, MA
+  </footer>
 
 </body>
 </html>

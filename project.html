@@ -5,69 +5,106 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="Style.css">
-
-  <title>My Projects </title>
+  <title>My Projects | Andrew Sanft</title>
 </head>
 <body>
-  <div>
-    <a href="index.html" target="_blank" rel="noopener noreferrer" style="color: silver; font-weight: bold; font-size: 10px;">
-      Back to main page
-    </a>
-  </div>
 
-  <header>
-    <h1 class="text-center">
-      My Projects
-    </h1>
+  <!-- Top Navigation -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Andrew Sanft</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="project.html" class="active">Projects</a>
+        <a href="Andrew Sanft Resume.docx-2.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="text-center my-5 px-3">
+    <h1 class="fw-bold">My Projects</h1>
+    <p class="subtitle-text">Internship work, software engineering, data analytics, and undergraduate research</p>
   </header>
 
-  
-  <div class="container">
-    <div class="row">
-      
-      <div class="col-lg">
-        <p>
-          One of my recent Projects that I did was for my internship with global partners. In this project I was tasked to implement ai within a c-store. My creation
-          for this topic was a website with locational api's such as ticket master, and weather to help predict foot traffic and sales for the week. This website would also be used 
-          as an ordering site to order based on the ai model and predictions.
-        </p>
-      </div>
+  <div class="container pb-5">
+    <div class="row g-4">
 
-      <div class="col-lg">
-        <p>
-          Another project that I've worked on recently was Analyzing crime trends in New York city using data analysis and jupyter notebooks.
-          In this project my goal was to see if Covid-19 and the pandemic had any affect on New York's main burroughs crime trends. To do this we
-          used a large data sheet and prediction graphs to see if we could create and find a link. This project was presented at BSU's STARS spring 2026.
-        </p>
-         <div class="resume-link">
-          <a href="320 Project.pdf" target="_blank" rel="noopener noreferrer" style="color:silver; font-weight: bold; font-size: 16px;">
-            check out the project
-          </a>
+      <!-- Box 1: Count It! -->
+      <div class="col-md-6 col-lg-3 d-flex">
+        <div class="project-card w-100">
+          <div>
+            <span class="project-tag">Fall 2026 &bull; COMP 390</span>
+            <h3>Count It!</h3>
+            <p>
+              Collaborated with a team to build a desktop personal finance and budgeting application using Java, JavaFX, Maven, and SQLite with user authentication, budget tracking, and financial views.
+            </p>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/AndrewSanft/CountIt" target="_blank" rel="noopener noreferrer" class="project-link">
+              View on GitHub &rarr;
+            </a>
+          </div>
         </div>
       </div>
-     
 
-      <div class="col-lg">
-        <p>
-          A third Project that I enjoyed doing was my project Using the BSU telescope. For this Project I had to use the BSU telescope to take pictures of our chosen stars
-          and use these pictures along with a software to color and layer the images, to create what the stars look like in our solar system. This project was also 
-          presented at BSU STARS spring 2024.
-        </p>
-          <div class="resume-link">
-            <a href="poster_template_42x36 for stars 2024 copy.pdf" target="_blank" rel="noopener noreferrer" style="color:silver; font-weight: bold; font-size: 16px;">
-            Check out the project
-            </a>
-         </div>
+      <!-- Box 2: Global Partners Internship -->
+      <div class="col-md-6 col-lg-3 d-flex">
+        <div class="project-card w-100">
+          <div>
+            <span class="project-tag">Summer 2026 &bull; Internship</span>
+            <h3>AI C-Store Ordering Site</h3>
+            <p>
+              Built a website for my Global Partners internship using locational APIs—including Ticketmaster and weather data—to forecast weekly foot traffic and sales and automate store ordering based on AI predictions.
+            </p>
+          </div>
+          <div class="project-footer">
+            <span class="project-status">Global Partners Project</span>
+          </div>
+        </div>
       </div>
 
-    </div> 
-  </div> 
-  
+      <!-- Box 3: NYC Crime Analysis -->
+      <div class="col-md-6 col-lg-3 d-flex">
+        <div class="project-card w-100">
+          <div>
+            <span class="project-tag">Spring 2026 &bull; BSU STARS</span>
+            <h3>NYC Crime Trends</h3>
+            <p>
+              Analyzed crime trends across New York City's main boroughs using Python, Jupyter Notebooks, and prediction graphs to examine whether COVID-19 impacted crime rates.
+            </p>
+          </div>
+          <div class="project-footer">
+            <a href="320 Project.pdf" target="_blank" rel="noopener noreferrer" class="project-link">
+              Check out the project &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Box 4: BSU Telescope -->
+      <div class="col-md-6 col-lg-3 d-flex">
+        <div class="project-card w-100">
+          <div>
+            <span class="project-tag">Spring 2024 &bull; BSU STARS</span>
+            <h3>BSU Telescope Imaging</h3>
+            <p>
+              Operated the BSU observatory telescope to capture star exposures and used image-processing software to layer and color the captures into composite views of stars in our solar system.
+            </p>
+          </div>
+          <div class="project-footer">
+            <a href="poster_template_42x36 for stars 2024 copy.pdf" target="_blank" rel="noopener noreferrer" class="project-link">
+              Check out the project &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
   <footer>
-		<p class="Group Project idea">
-			For our final group project, I think a good idea may to make a website that would be able to
-      not crash whenever you try to register for classes at BSU, or a BSU portal with a better user experience for students.
-		</p>
-	</footer>
+    &copy; 2026 Andrew Sanft &bull; Bridgewater, MA
+  </footer>
+
 </body>
 </html>
